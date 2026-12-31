@@ -1,0 +1,33 @@
+body { margin: 0; background: #f7f1e3; color: #33292a; font: 16px/1.6 "Segoe UI", Arial, sans-serif; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 20px; background: #6e1f35; }
+header a { color: #fffaf0; text-decoration: none; }
+.logo { font-weight: bold; font-size: 20px; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; }
+nav a.aktif { border-bottom: 2px solid #e8905f; }
+#tombol-menu { display: none; }
+main { max-width: 800px; margin: 20px auto; padding: 16px 24px 32px; background: #fffcf4; }
+h1, h2 { color: #6e1f35; }
+a { color: #a8481f; }
+.baris { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0; }
+button, select, input { font: inherit; }
+button, select { padding: 6px 14px; border: 1px solid #998a80; border-radius: 4px; background: #fff; cursor: pointer; }
+button.utama { background: #a8481f; border-color: #a8481f; color: #fff; }
+.gulir { overflow-x: auto; }
+.matriks { border-collapse: collapse; margin: 6px 0; font-family: Consolas, monospace; border-left: 2px solid; border-right: 2px solid; }
+.matriks td { padding: 4px 8px; text-align: center; white-space: nowrap; }
+.matriks td.pemisah { border-left: 1px solid #a8481f; }
+.matriks input { width: 64px; padding: 5px; text-align: center; font-family: inherit; }
+.matriks input.salah { border: 2px solid #b00020; }
+.hasil-akhir { margin: 20px 0; padding: 2px 16px 14px; background: #f8e9dc; border-left: 4px solid #a8481f; }
+.galat { color: #b00020; }
+details { padding: 6px 0; border-bottom: 1px solid #e5dac6; }
+summary { cursor: pointer; }
+.sebelum-sesudah { display: flex; flex-wrap: wrap; gap: 24px; }
+
+@media (max-width: 640px) {
+  #tombol-menu { display: block; }
+  nav { display: none; width: 100%; flex-direction: column; gap: 6px; }
+  nav.terbuka { display: flex; }
+  main { margin: 0; padding: 12px 14px 28px; }
+  .matriks input { width: 52px; }
+}

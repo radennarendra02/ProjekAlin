@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MATRIKA</title>
+  <link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#beranda">Aljabar Linear</a>
+    <button id="tombol-menu">Menu</button>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#reduksi">Reduksi Matriks</a>
+      <a href="#determinan">Determinan</a>
+      <a href="#invers">Invers</a>
+      <a href="#spl">SPL</a>
+      <a href="#tentang">Tentang</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="beranda">
+      <h1>MATRIKA</h1>
+      <p>Aplikasi untuk menghitung aljabar linear. Semua operasi baris ditampilkan, sehingga pengguna bisa mengikuti langkah penyelesaiannya.</p>
+      <ul>
+        <li><a href="#reduksi">Reduksi matriks (MEBT)</a>, sampai 8×8</li>
+        <li><a href="#determinan">Determinan</a>, sampai 8×8</li>
+        <li><a href="#invers">Invers</a>, sampai 8×8</li>
+        <li><a href="#spl">SPL</a>, maksimal 4 persamaan 5 variabel</li>
+      </ul>
+      <p>Cara pakai: pilih ukuran, isi matriksnya, klik Hitung. Boleh isi pecahan (2/3) atau desimal (0,5).</p>
+    </section>
+
+    <section id="lembar" hidden>
+      <h1 id="judul"></h1>
+      <p id="penjelasan"></p>
+      <div class="baris" id="ukuran"></div>
+      <div class="gulir" id="area-input"></div>
+      <div class="baris">
+        <button id="hitung" class="utama">Hitung</button>
+        <button id="contoh">Contoh</button>
+        <button id="kosongkan">Kosongkan</button>
+        <label>Tampilkan sebagai <select id="bentuk"><option>Pecahan</option><option>Desimal</option></select></label>
+      </div>
+      <div id="area-hasil"></div>
+      <div id="area-langkah"></div>
+    </section>
+
+    <section id="tentang" hidden>
+      <h1>Tentang</h1>
+      <p>MATRIKA menggunakan HTML, CSS, dan JavaScript. Hitungannya berjalan di browser, tidak ada data yang dikirim ke mana pun.</p>
+      <p>Dibuat oleh:<br>Raden Panji Hariyo Narendra<br>NPM 140810250085</p>
+    </section>
+  </main>
+
+  <script src="js/pecahan.js"></script>
+  <script src="js/matriks.js"></script>
+  <script src="js/reduksi.js"></script>
+  <script src="js/determinan.js"></script>
+  <script src="js/invers.js"></script>
+  <script src="js/spl.js"></script>
+  <script src="js/halaman.js"></script>
+</body>
+</html>
